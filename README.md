@@ -5,8 +5,8 @@ I build AI systems in Python, then measure where they break.
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/yashashmathur/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yashashmathur2005@gmail.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/yashashmathur01)
-[![Paper](https://img.shields.io/badge/Paper-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.21602605)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF)](https://www.kaggle.com/yashashmathur01)
+[![Paper](https://img.shields.io/badge/Paper-1682D4)](https://doi.org/10.5281/zenodo.21602605)
 
 **Open to:** a 6-month internship from January 2027 and full-time roles from July 2027, in AI or machine learning engineering. Remote, or in Bengaluru or Gurgaon.
 
@@ -39,7 +39,7 @@ I build AI systems in Python, then measure where they break.
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 
@@ -86,4 +86,4 @@ Co-author of [Using OWASP Juice Shop in Cybersecurity Education: A Literature Re
 
 ## GitHub activity
 
-![Contribution streak](https://streak-stats.demolab.com/?user=mathuryashash&theme=github-dark-blue&hide_border=true)
+![Contribution streak](https://streak-stats.demolab.com/?user=mathuryashash&theme=github-dark-blue&hide_border=true&disable_animations=true)
